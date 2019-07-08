@@ -7,6 +7,6 @@ Another big problem in other libaries, that we can't inject any property if this
 
 This framework has been tested on perfomance, and its performance are equal to other DI frameworks.
 
-So, if i assure your to use my library, welcome to wiki. Click on get started and good luck!
+So, if i assured your to use my library, welcome to wiki. Click on get started and good luck!
 
 ## [Get started](https://github.com/Hadevs/SwiftInjector/wiki/Get-started)
